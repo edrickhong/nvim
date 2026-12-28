@@ -14,7 +14,6 @@ return require('lazy').setup({
 
 	,'marko-cerovac/material.nvim'
 	,'chentoast/marks.nvim'
-	,'tversteeg/registers.nvim'
 	,'tikhomirov/vim-glsl'
 
 	,'yamatsum/nvim-cursorline'
@@ -25,6 +24,12 @@ return require('lazy').setup({
 			require('ibl').setup{
 			}
 		end
+	}
+
+
+	,{
+		url = 'https://codeberg.org/fosk/registers.nvim.git',
+		name = 'registers.nvim',
 	}
 
 	--required by telescope.nvim
